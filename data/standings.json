@@ -1,7 +1,7 @@
 {
  "season": "2026-27",
  "mode": "live",
- "updatedAt": "2026-11-30T03:29:20Z",
+ "updatedAt": "2026-11-30T15:35:31Z",
  "source": "ESPN",
  "teams": {
   "Atlanta": {
@@ -41,7 +41,7 @@
    "l": 7
   },
   "Golden State": {
-   "w": 10,
+   "w": 11,
    "l": 9
   },
   "Houston": {
@@ -54,7 +54,7 @@
   },
   "LA Clips": {
    "w": 4,
-   "l": 14
+   "l": 15
   },
   "LA Luka's": {
    "w": 16,
@@ -73,7 +73,7 @@
    "l": 18
   },
   "Minnesota": {
-   "w": 14,
+   "w": 15,
    "l": 6
   },
   "New Orleans": {
@@ -106,7 +106,7 @@
   },
   "Sacramento": {
    "w": 2,
-   "l": 16
+   "l": 17
   },
   "San Antonio": {
    "w": 17,
