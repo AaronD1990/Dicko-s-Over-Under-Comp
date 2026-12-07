@@ -1,7 +1,7 @@
 {
  "season": "2026-27",
  "mode": "live",
- "updatedAt": "2026-12-07T03:33:46Z",
+ "updatedAt": "2026-12-07T15:32:35Z",
  "source": "ESPN",
  "teams": {
   "Atlanta": {
@@ -33,7 +33,7 @@
    "l": 10
   },
   "Denver": {
-   "w": 11,
+   "w": 12,
    "l": 9
   },
   "Detroit": {
@@ -106,7 +106,7 @@
   },
   "Sacramento": {
    "w": 2,
-   "l": 19
+   "l": 20
   },
   "San Antonio": {
    "w": 19,
