@@ -1,15 +1,15 @@
 {
  "season": "2026-27",
  "mode": "live",
- "updatedAt": "2026-12-08T05:06:02Z",
+ "updatedAt": "2026-12-09T04:50:11Z",
  "source": "ESPN",
  "teams": {
   "Atlanta": {
    "w": 14,
-   "l": 8
+   "l": 9
   },
   "Boston": {
-   "w": 15,
+   "w": 16,
    "l": 8
   },
   "Brooklyn": {
