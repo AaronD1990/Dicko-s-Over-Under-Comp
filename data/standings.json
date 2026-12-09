@@ -1,7 +1,7 @@
 {
  "season": "2026-27",
  "mode": "live",
- "updatedAt": "2026-12-09T04:50:11Z",
+ "updatedAt": "2026-12-09T21:13:27Z",
  "source": "ESPN",
  "teams": {
   "Atlanta": {
@@ -62,7 +62,7 @@
   },
   "Memphis": {
    "w": 16,
-   "l": 8
+   "l": 9
   },
   "Miami": {
    "w": 14,
@@ -109,7 +109,7 @@
    "l": 20
   },
   "San Antonio": {
-   "w": 19,
+   "w": 20,
    "l": 5
   },
   "Toronto": {
