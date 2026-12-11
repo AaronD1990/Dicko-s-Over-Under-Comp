@@ -1,7 +1,7 @@
 {
  "season": "2026-27",
  "mode": "live",
- "updatedAt": "2026-12-11T05:55:51Z",
+ "updatedAt": "2026-12-11T23:39:17Z",
  "source": "ESPN",
  "teams": {
   "Atlanta": {
@@ -45,7 +45,7 @@
    "l": 10
   },
   "Houston": {
-   "w": 18,
+   "w": 19,
    "l": 5
   },
   "Indiana": {
@@ -54,7 +54,7 @@
   },
   "LA Clips": {
    "w": 5,
-   "l": 17
+   "l": 18
   },
   "LA Luka's": {
    "w": 18,
