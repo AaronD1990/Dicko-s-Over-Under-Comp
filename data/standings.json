@@ -1,7 +1,7 @@
 {
  "season": "2026-27",
  "mode": "live",
- "updatedAt": "2026-12-13T06:28:15Z",
+ "updatedAt": "2026-12-13T23:51:39Z",
  "source": "ESPN",
  "teams": {
   "Atlanta": {
@@ -9,12 +9,12 @@
    "l": 9
   },
   "Boston": {
-   "w": 16,
+   "w": 17,
    "l": 8
   },
   "Brooklyn": {
    "w": 8,
-   "l": 15
+   "l": 16
   },
   "Charlotte": {
    "w": 6,
@@ -85,7 +85,7 @@
    "l": 12
   },
   "OKC": {
-   "w": 12,
+   "w": 13,
    "l": 12
   },
   "Orlando": {
@@ -114,7 +114,7 @@
   },
   "Toronto": {
    "w": 10,
-   "l": 13
+   "l": 14
   },
   "Utah": {
    "w": 7,
