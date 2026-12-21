@@ -1,15 +1,15 @@
 {
  "season": "2026-27",
  "mode": "live",
- "updatedAt": "2026-12-20T23:39:08Z",
+ "updatedAt": "2026-12-21T05:48:40Z",
  "source": "ESPN",
  "teams": {
   "Atlanta": {
    "w": 17,
-   "l": 10
+   "l": 11
   },
   "Boston": {
-   "w": 20,
+   "w": 21,
    "l": 8
   },
   "Brooklyn": {
@@ -25,7 +25,7 @@
    "l": 16
   },
   "Cleveland": {
-   "w": 11,
+   "w": 12,
    "l": 17
   },
   "Dallas": {
@@ -38,10 +38,10 @@
   },
   "Detroit": {
    "w": 16,
-   "l": 11
+   "l": 12
   },
   "Golden State": {
-   "w": 14,
+   "w": 15,
    "l": 13
   },
   "Houston": {
@@ -49,12 +49,12 @@
    "l": 8
   },
   "Indiana": {
-   "w": 11,
+   "w": 12,
    "l": 16
   },
   "LA Clips": {
    "w": 5,
-   "l": 21
+   "l": 22
   },
   "LA Luka's": {
    "w": 22,
@@ -65,12 +65,12 @@
    "l": 11
   },
   "Miami": {
-   "w": 18,
+   "w": 19,
    "l": 9
   },
   "Milwaukee": {
    "w": 5,
-   "l": 24
+   "l": 25
   },
   "Minnesota": {
    "w": 20,
@@ -78,14 +78,14 @@
   },
   "New Orleans": {
    "w": 8,
-   "l": 21
+   "l": 22
   },
   "New York": {
    "w": 15,
    "l": 13
   },
   "OKC": {
-   "w": 14,
+   "w": 15,
    "l": 13
   },
   "Orlando": {
@@ -106,10 +106,10 @@
   },
   "Sacramento": {
    "w": 4,
-   "l": 22
+   "l": 23
   },
   "San Antonio": {
-   "w": 23,
+   "w": 24,
    "l": 6
   },
   "Toronto": {
@@ -118,7 +118,7 @@
   },
   "Utah": {
    "w": 7,
-   "l": 22
+   "l": 23
   },
   "Washington": {
    "w": 10,
