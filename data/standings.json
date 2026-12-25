@@ -1,7 +1,7 @@
 {
  "season": "2026-27",
  "mode": "live",
- "updatedAt": "2026-12-24T08:56:38Z",
+ "updatedAt": "2026-12-25T19:54:53Z",
  "source": "ESPN",
  "teams": {
   "Atlanta": {
@@ -82,7 +82,7 @@
   },
   "New York": {
    "w": 15,
-   "l": 15
+   "l": 16
   },
   "OKC": {
    "w": 16,
@@ -109,7 +109,7 @@
    "l": 25
   },
   "San Antonio": {
-   "w": 26,
+   "w": 27,
    "l": 6
   },
   "Toronto": {
