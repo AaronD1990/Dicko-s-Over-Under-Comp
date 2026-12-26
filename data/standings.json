@@ -1,12 +1,12 @@
 {
  "season": "2026-27",
  "mode": "live",
- "updatedAt": "2026-12-26T13:17:57Z",
+ "updatedAt": "2026-12-26T23:42:59Z",
  "source": "ESPN",
  "teams": {
   "Atlanta": {
    "w": 18,
-   "l": 11
+   "l": 12
   },
   "Boston": {
    "w": 23,
@@ -17,7 +17,7 @@
    "l": 19
   },
   "Charlotte": {
-   "w": 11,
+   "w": 12,
    "l": 18
   },
   "Chicago": {
@@ -102,7 +102,7 @@
   },
   "Portland": {
    "w": 17,
-   "l": 13
+   "l": 14
   },
   "Sacramento": {
    "w": 4,
@@ -121,7 +121,7 @@
    "l": 23
   },
   "Washington": {
-   "w": 11,
+   "w": 12,
    "l": 20
   }
  }
