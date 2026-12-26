@@ -1,7 +1,7 @@
 {
  "season": "2026-27",
  "mode": "live",
- "updatedAt": "2026-12-26T06:03:15Z",
+ "updatedAt": "2026-12-26T13:17:57Z",
  "source": "ESPN",
  "teams": {
   "Atlanta": {
@@ -33,7 +33,7 @@
    "l": 11
   },
   "Denver": {
-   "w": 16,
+   "w": 17,
    "l": 12
   },
   "Detroit": {
@@ -42,7 +42,7 @@
   },
   "Golden State": {
    "w": 15,
-   "l": 15
+   "l": 16
   },
   "Houston": {
    "w": 22,
