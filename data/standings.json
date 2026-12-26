@@ -1,7 +1,7 @@
 {
  "season": "2026-27",
  "mode": "live",
- "updatedAt": "2026-12-26T00:08:42Z",
+ "updatedAt": "2026-12-26T06:03:15Z",
  "source": "ESPN",
  "teams": {
   "Atlanta": {
@@ -58,7 +58,7 @@
   },
   "LA Luka's": {
    "w": 23,
-   "l": 7
+   "l": 8
   },
   "Memphis": {
    "w": 21,
@@ -74,7 +74,7 @@
   },
   "Minnesota": {
    "w": 21,
-   "l": 10
+   "l": 11
   },
   "New Orleans": {
    "w": 8,
@@ -85,7 +85,7 @@
    "l": 16
   },
   "OKC": {
-   "w": 16,
+   "w": 17,
    "l": 14
   },
   "Orlando": {
@@ -93,7 +93,7 @@
    "l": 14
   },
   "Philadelphia": {
-   "w": 19,
+   "w": 20,
    "l": 11
   },
   "Phoenix": {
