@@ -1,7 +1,7 @@
 {
  "season": "2026-27",
  "mode": "live",
- "updatedAt": "2026-12-27T13:28:48Z",
+ "updatedAt": "2026-12-27T23:58:50Z",
  "source": "ESPN",
  "teams": {
   "Atlanta": {
@@ -46,7 +46,7 @@
   },
   "Houston": {
    "w": 22,
-   "l": 8
+   "l": 9
   },
   "Indiana": {
    "w": 14,
@@ -85,7 +85,7 @@
    "l": 16
   },
   "OKC": {
-   "w": 17,
+   "w": 18,
    "l": 14
   },
   "Orlando": {
