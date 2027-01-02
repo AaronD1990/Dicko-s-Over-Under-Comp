@@ -1,7 +1,7 @@
 {
  "season": "2026-27",
  "mode": "live",
- "updatedAt": "2027-01-02T06:36:01Z",
+ "updatedAt": "2027-01-02T20:48:27Z",
  "source": "ESPN",
  "teams": {
   "Atlanta": {
@@ -18,14 +18,14 @@
   },
   "Charlotte": {
    "w": 14,
-   "l": 19
+   "l": 20
   },
   "Chicago": {
    "w": 13,
    "l": 20
   },
   "Cleveland": {
-   "w": 16,
+   "w": 17,
    "l": 18
   },
   "Dallas": {
